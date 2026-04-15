@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-04-15
+
+### Added
+
+- Official support for Django 5.2
+- Official support for Wagtail 7.0, 7.1, 7.2, and 7.3
+- Added `"Framework :: Django :: 5.2"` and `"Framework :: Wagtail :: 7"` PyPI classifiers
+
+### Changed
+
+- Replaced deprecated `classnames="icon icon-site"` with `icon_name="site"` in Wagtail admin menu hook for Wagtail 7.x compatibility
+- Added `wagtail.contrib.redirects` to test app `INSTALLED_APPS` (required when using `RedirectMiddleware`)
+- Removed `USE_L10N = True` from test settings (deprecated since Django 4.0; default is now `True`)
+- Fixed Python version matrix in `tox.ini`: Django 5.x environments now correctly require Python 3.10+
+- Updated `interactive` tox environment base Python to 3.13
+- Updated CI `PYTHON_LATEST` to `3.13`
+
 ## [0.15.0] - 2024-11-25
 
 - Drop support for Python 3.8, Wagtail < 4.2, Django < 4.2
@@ -68,7 +85,8 @@ This release will use `main` as the default branch. To change it anything else, 
 
  - [Support for Wagtail 2.14](https://github.com/wagtail/wagtail-localize-git/pull/15)
 
-[unreleased]: https://github.com/wagtail/wagtail-localize-git/compare/v0.14.1...HEAD
+[unreleased]: https://github.com/wagtail/wagtail-localize-git/compare/v0.16.0...HEAD
+[0.16.0]: https://github.com/wagtail/wagtail-localize-git/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/wagtail/wagtail-localize-git/compare/v0.14.1...v0.15.0
 [0.14.1]: https://github.com/wagtail/wagtail-localize-git/compare/v0.14.0...v0.14.1
 [0.14]: https://github.com/wagtail/wagtail-localize-git/compare/v0.13.0...v0.14.0

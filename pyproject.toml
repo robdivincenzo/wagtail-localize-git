@@ -22,15 +22,17 @@ classifiers = [
     "Framework :: Django :: 4.2",
     "Framework :: Django :: 5.0",
     "Framework :: Django :: 5.1",
+    "Framework :: Django :: 5.2",
     "Framework :: Wagtail",
     "Framework :: Wagtail :: 5",
     "Framework :: Wagtail :: 6",
+    "Framework :: Wagtail :: 7",
 ]
 
 dynamic = ["version"]
 requires-python = ">=3.9"
 dependencies = [
-    "Django>=4.2,<5.2",
+    "Django>=4.2,<5.3",
     "Wagtail>=5.2",
     "wagtail-localize>=1.0",
     "pygit2>=1.0,<2.0",
