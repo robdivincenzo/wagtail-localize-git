@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Replaced deprecated `classnames="icon icon-site"` with `icon_name="site"` in Wagtail admin menu hook for Wagtail 7.x compatibility
+- Replaced removed `classnames="icon icon-site"` with `classname="icon icon-site"` in Wagtail admin menu hook (`classnames` plural was removed in Wagtail 7.0)
 - Added `wagtail.contrib.redirects` to test app `INSTALLED_APPS` (required when using `RedirectMiddleware`)
 - Removed `USE_L10N = True` from test settings (deprecated since Django 4.0; default is now `True`)
 - Fixed Python version matrix in `tox.ini`: Django 5.x environments now correctly require Python 3.10+

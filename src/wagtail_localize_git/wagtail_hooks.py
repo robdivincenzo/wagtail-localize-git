@@ -40,6 +40,6 @@ def register_menu_item():
     return PontoonMenuItem(
         _("Pontoon"),
         reverse("wagtail_localize_git:dashboard"),
-        icon_name="site",
+        classname="icon icon-site",
         order=500,
     )
